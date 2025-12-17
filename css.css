@@ -1,0 +1,138 @@
+.container {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  grid-template-rows: auto auto auto auto;
+  gap: 10px;
+  background-color: aquamarine;
+  padding: 10px;
+}
+
+.header {
+  grid-column: 1 / 9;
+  grid-row: 1;
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px;
+  border: 4px solid black;
+}
+
+.header img {
+  max-height: 5000px;
+}
+
+.una {
+  /* Integrantes */
+  grid-column: 1 / 5;
+  grid-row: 2;
+  background-color: purple;
+  border: 4px solid lightgreen;
+  padding: 10px;
+}
+
+.dos {
+  /* Carrera */
+  grid-column: 1 / 5;
+  grid-row: 3;
+  background-color: white;
+  border: 4px solid black;
+  padding: 10px;
+}
+
+.calculadora {
+  /* Calculadora Basica */
+  grid-column: 5 / 9;
+  grid-row: 2 / 4;
+  background-color: white;
+  border: 4px solid black;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  padding: 10px;
+}
+
+#calculator {
+  width: 100%;
+  max-width: 300px;
+  background: #f4f4f4;
+  padding: 10px;
+  border-radius: 5px;
+  border: 2px solid #333;
+}
+
+#display {
+  width: 100%;
+  height: 40px;
+  margin-bottom: 10px;
+  font-size: 1.5em;
+  text-align: right;
+  padding: 5px;
+  box-sizing: border-box;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
+}
+
+.buttons button {
+  padding: 15px;
+  font-size: 1.2em;
+  cursor: pointer;
+  background: #e0e0e0;
+  border: 1px solid #999;
+}
+
+.buttons button:hover {
+  background: #d0d0d0;
+}
+
+.tres {
+  /* Footer */
+  grid-column: 1 / 9;
+  grid-row: 4;
+  background-color: white;
+  border: 4px solid black;
+  padding: 10px;
+  text-align: center;
+}
+
+.navegacion {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
+}
+
+.formulario {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
+  border: 4px solid black;
+  padding: 10px;
+  background-color: white;
+}
+
+.formulario_registro {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
+  border: 4px solid black;
+  padding: 10px;
+  background-color: white;
+
+}
+
+.formulario_registro input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.formulario_registro button {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
